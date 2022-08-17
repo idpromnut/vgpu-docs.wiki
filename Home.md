@@ -4,8 +4,8 @@ Welcome to the vgpu-docs wiki!
 
 ## [Proxmox](Proxmox)
 
-## [VMware ESX](VMware ESX)
+## [VMware ESX](VMware_ESX)
 
-## [Microsoft Hyper-V](Microsoft Hyper-V)
+## [Microsoft Hyper-V](Microsoft_Hyper-V)
 
 ## [Parsec](Parsec)
